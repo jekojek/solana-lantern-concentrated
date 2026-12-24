@@ -43,7 +43,7 @@
 //   same range. The final window is 72 unseen bars, so these numbers are
 //   evidence, not a promise. Official kit grade-local on this worktree:
 //   net PnL +$885.65, 38 trades, win rate 75%, max drawdown 4.40%,
-//   guardrails met, reproduced byte for byte.
+//   fees $92.82, guardrails met, reproduced byte for byte.
 
 import { runBars, type BarsState, type OrderInput } from './vendor/makefun-bars.ts';
 
